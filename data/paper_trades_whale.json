@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-29T10:37:45.150255+00:00",
+  "updated_at": "2026-11-29T20:01:09.777914+00:00",
   "bankroll_initial": 10000.0,
   "cash": 10000.0,
   "equity": 10000.0,
   "realized_pnl": 0.0,
   "unrealized_pnl": 0,
-  "ticks_seen": 63,
+  "ticks_seen": 87,
   "signals_fired": 0,
   "fills": 0,
   "resolutions": 0,
