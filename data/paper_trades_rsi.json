@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30T10:48:56.000459+00:00",
+  "updated_at": "2026-11-30T23:10:41.426493+00:00",
   "bankroll_initial": 10000.0,
-  "cash": 9500.0,
+  "cash": 10000.0,
   "equity": 10000.0,
   "realized_pnl": 0.0,
-  "unrealized_pnl": 0.0,
-  "ticks_seen": 109,
-  "signals_fired": 1,
-  "fills": 1,
+  "unrealized_pnl": 0,
+  "ticks_seen": 64,
+  "signals_fired": 0,
+  "fills": 0,
   "min_ev_pct": 5.0,
   "config": {
     "bankroll": 10000.0,
@@ -43,49 +43,9 @@
     "confluence_volume_usd": 25000.0,
     "confluence_book_min": 2.5
   },
-  "open_positions": [
-    {
-      "position_id": "3cf58f40",
-      "strategy": "mean_reversion",
-      "token_id": "55290827599553280245963175724940496753557722439999671239772487781170052583987",
-      "condition_id": "0xd65891729ce093cc12236856837eba1a0872fc7998fd4294c21346f7db68079c",
-      "entry_ts": 1796033852.187,
-      "entry_price": 0.938,
-      "shares": 533.0490405117271,
-      "notional": 499.99999999999994,
-      "target_price": 0.99,
-      "stop_price": 0.8442,
-      "trailing_stop": 0.9378571428571428,
-      "mark_price": 0.938,
-      "status": "open",
-      "exit_ts": null,
-      "exit_price": null,
-      "exit_reason": null,
-      "realized_pnl": null,
-      "reason": "oversold rsi=0.0",
-      "unrealized_pnl": 0.0,
-      "return_pct": 0.0
-    }
-  ],
+  "open_positions": [],
   "closed_positions": [],
-  "recent_signals": [
-    {
-      "strategy": "mean_reversion",
-      "token_id": "55290827599553280245963175724940496753557722439999671239772487781170052583987",
-      "condition_id": "0xd65891729ce093cc12236856837eba1a0872fc7998fd4294c21346f7db68079c",
-      "ts": 1796033852.187,
-      "entry_price": 0.938,
-      "target_price": 0.99,
-      "stop_price": 0.8442,
-      "reason": "oversold rsi=0.0",
-      "indicators": {
-        "rsi": 0.0,
-        "bb_mid": 0.9389,
-        "bb_lower": 0.9381499999999999,
-        "liquidity_usd": 50000.0
-      }
-    }
-  ],
+  "recent_signals": [],
   "profile": "profile_rsi_mean_reversion",
   "max_drawdown_pct": 0.0,
   "peak_equity": 10000.0
