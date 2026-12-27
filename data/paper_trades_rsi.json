@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-27T02:25:21.820159+00:00",
+  "updated_at": "2026-12-27T09:09:22.745845+00:00",
   "bankroll_initial": 10000.0,
-  "cash": 10000.0,
-  "equity": 10000.0,
-  "realized_pnl": 0.0,
+  "cash": 9999.468085106382,
+  "equity": 9999.468085106382,
+  "realized_pnl": -0.5319148936169995,
   "unrealized_pnl": 0,
-  "ticks_seen": 137,
-  "signals_fired": 0,
-  "fills": 0,
+  "ticks_seen": 72,
+  "signals_fired": 1,
+  "fills": 1,
   "min_ev_pct": 5.0,
   "config": {
     "bankroll": 10000.0,
@@ -44,9 +44,49 @@
     "confluence_book_min": 2.5
   },
   "open_positions": [],
-  "closed_positions": [],
-  "recent_signals": [],
+  "closed_positions": [
+    {
+      "position_id": "dd3d2a56",
+      "strategy": "mean_reversion",
+      "token_id": "26930844951471612827925270830087046333229637930899178134435055616497220846773",
+      "condition_id": "0x909659c9436228e2be56d5582ba6188166f2f8bf3c596335512c8f2e380d01ec",
+      "entry_ts": 1798345886.23,
+      "entry_price": 0.94,
+      "shares": 531.9148936170213,
+      "notional": 500.0,
+      "target_price": 0.99,
+      "stop_price": 0.846,
+      "trailing_stop": 0.939,
+      "mark_price": 0.939,
+      "status": "stop_loss",
+      "exit_ts": 1798345886.23,
+      "exit_price": 0.939,
+      "exit_reason": "stop_loss",
+      "realized_pnl": -0.5319148936169995,
+      "reason": "oversold rsi=0.0",
+      "unrealized_pnl": 0.0,
+      "return_pct": -0.0010638297872340437
+    }
+  ],
+  "recent_signals": [
+    {
+      "strategy": "mean_reversion",
+      "token_id": "26930844951471612827925270830087046333229637930899178134435055616497220846773",
+      "condition_id": "0x909659c9436228e2be56d5582ba6188166f2f8bf3c596335512c8f2e380d01ec",
+      "ts": 1798345886.23,
+      "entry_price": 0.94,
+      "target_price": 0.99,
+      "stop_price": 0.846,
+      "reason": "oversold rsi=0.0",
+      "indicators": {
+        "rsi": 0.0,
+        "bb_mid": null,
+        "bb_lower": null,
+        "liquidity_usd": 50000.0
+      }
+    }
+  ],
   "profile": "profile_rsi_mean_reversion",
-  "max_drawdown_pct": 0.0,
+  "max_drawdown_pct": 0.005319148936177953,
   "peak_equity": 10000.0
 }
