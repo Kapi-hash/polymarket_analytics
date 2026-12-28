@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-28T09:29:39.007558+00:00",
+  "updated_at": "2026-12-28T20:27:02.472104+00:00",
   "bankroll_initial": 10000.0,
-  "cash": 10000.0,
-  "equity": 10000.0,
-  "realized_pnl": 0.0,
-  "unrealized_pnl": 0,
-  "ticks_seen": 107,
-  "signals_fired": 0,
-  "fills": 0,
+  "cash": 9497.316384180791,
+  "equity": 9996.607119928094,
+  "realized_pnl": -2.8248587570621453,
+  "unrealized_pnl": -0.5680213148433493,
+  "ticks_seen": 159,
+  "signals_fired": 2,
+  "fills": 2,
   "min_ev_pct": 5.0,
   "config": {
     "bankroll": 10000.0,
@@ -43,10 +43,89 @@
     "confluence_volume_usd": 25000.0,
     "confluence_book_min": 2.5
   },
-  "open_positions": [],
-  "closed_positions": [],
-  "recent_signals": [],
+  "open_positions": [
+    {
+      "position_id": "d1416154",
+      "strategy": "mean_reversion",
+      "token_id": "87854174148074652060467921081181402357467303721471806610111179101805869578687",
+      "condition_id": "0x0f49db97f71c68b1e42a6d16e3de93d85dbf7d4148e3f018eb79e88554be9f75",
+      "entry_ts": 1798487321.286,
+      "entry_price": 0.88,
+      "shares": 568.0213148433488,
+      "notional": 499.85875706214694,
+      "target_price": 0.99,
+      "stop_price": 0.792,
+      "trailing_stop": 0.8777142857142857,
+      "mark_price": 0.879,
+      "status": "open",
+      "exit_ts": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "realized_pnl": null,
+      "reason": "oversold rsi=5.9",
+      "unrealized_pnl": -0.5680213148433493,
+      "return_pct": -0.0011363636363636374
+    }
+  ],
+  "closed_positions": [
+    {
+      "position_id": "45136669",
+      "strategy": "mean_reversion",
+      "token_id": "87854174148074652060467921081181402357467303721471806610111179101805869578687",
+      "condition_id": "0x0f49db97f71c68b1e42a6d16e3de93d85dbf7d4148e3f018eb79e88554be9f75",
+      "entry_ts": 1798485050.03,
+      "entry_price": 0.885,
+      "shares": 564.9717514124294,
+      "notional": 500.0,
+      "target_price": 0.99,
+      "stop_price": 0.7965,
+      "trailing_stop": 0.8844285714285715,
+      "mark_price": 0.88,
+      "status": "stop_loss",
+      "exit_ts": 1798487321.286,
+      "exit_price": 0.88,
+      "exit_reason": "stop_loss",
+      "realized_pnl": -2.8248587570621453,
+      "reason": "oversold rsi=0.0",
+      "unrealized_pnl": 0.0,
+      "return_pct": -0.005649717514124299
+    }
+  ],
+  "recent_signals": [
+    {
+      "strategy": "mean_reversion",
+      "token_id": "87854174148074652060467921081181402357467303721471806610111179101805869578687",
+      "condition_id": "0x0f49db97f71c68b1e42a6d16e3de93d85dbf7d4148e3f018eb79e88554be9f75",
+      "ts": 1798485050.03,
+      "entry_price": 0.885,
+      "target_price": 0.99,
+      "stop_price": 0.7965,
+      "reason": "oversold rsi=0.0",
+      "indicators": {
+        "rsi": 0.0,
+        "bb_mid": null,
+        "bb_lower": null,
+        "liquidity_usd": 50000.0
+      }
+    },
+    {
+      "strategy": "mean_reversion",
+      "token_id": "87854174148074652060467921081181402357467303721471806610111179101805869578687",
+      "condition_id": "0x0f49db97f71c68b1e42a6d16e3de93d85dbf7d4148e3f018eb79e88554be9f75",
+      "ts": 1798487321.286,
+      "entry_price": 0.88,
+      "target_price": 0.99,
+      "stop_price": 0.792,
+      "reason": "oversold rsi=5.9",
+      "indicators": {
+        "rsi": 5.882352941176464,
+        "bb_mid": null,
+        "bb_lower": null,
+        "liquidity_usd": 50000.0
+      }
+    }
+  ],
   "profile": "profile_rsi_mean_reversion",
-  "max_drawdown_pct": 0.0,
-  "peak_equity": 10000.0
+  "max_drawdown_pct": 0.039576282285022996,
+  "peak_equity": 10000.564971751412
 }
