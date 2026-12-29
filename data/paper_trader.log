@@ -4,9 +4,9 @@
      profile |       PnL($) |         ROI% |         Win% |        fills |      fees($) |       maxDD% |       equity
 ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------------
 profile_whal |        +0.00 |        +0.00 |          0.0 |            0 |       0.0000 |         0.00 |     10000.00
+profile_rsi_ |        +0.00 |        +0.00 |          0.0 |            0 |       0.0000 |         0.00 |     10000.00
 profile_mome |        +0.00 |        +0.00 |          0.0 |            0 |       0.0000 |         0.00 |     10000.00
 profile_swin |        +0.00 |        +0.00 |          0.0 |            0 |       0.0000 |         0.00 |     10000.00
-profile_rsi_ |        -3.39 |        -0.03 |          0.0 |            2 |       0.0000 |         0.04 |      9996.61
 ================================================================================================
 {
   "ok": true,
@@ -35,18 +35,18 @@ profile_rsi_ |        -3.39 |        -0.03 |          0.0 |            2 |      
       "description": "RSI < 25 on >$50k liq \u2192 20-EMA target",
       "kind": "swing",
       "journal": "data/paper_trades_rsi.json",
-      "realized_pnl": -2.8248587570621453,
-      "unrealized_pnl": -0.5680213148433493,
-      "total_pnl": -3.392880071905495,
-      "roi_pct": -0.03392880071905495,
+      "realized_pnl": 0.0,
+      "unrealized_pnl": 0,
+      "total_pnl": 0.0,
+      "roi_pct": 0.0,
       "win_rate_pct": 0.0,
-      "fills": 2,
-      "n_closed": 1,
+      "fills": 0,
+      "n_closed": 0,
       "fees_paid": 0.0,
-      "max_drawdown_pct": 0.039576282285022996,
-      "equity": 9996.607119928094,
+      "max_drawdown_pct": 0.0,
+      "equity": 10000.0,
       "bankroll": 10000.0,
-      "cash": 9497.316384180791
+      "cash": 10000.0
     },
     {
       "profile": "profile_momentum_drift",
